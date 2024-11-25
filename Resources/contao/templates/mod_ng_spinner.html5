@@ -1,0 +1,5 @@
+<div class="container">
+    <div id="loading" class="loading hidden">
+        Loading ...
+    </div>
+</div>
