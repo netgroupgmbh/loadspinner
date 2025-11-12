@@ -20,7 +20,7 @@ class LoadSpinner {
             for (const form of forms) {
                 form.addEventListener("submit", (e) => {
                     e.preventDefault()
-                    this.activte()
+                    this.activate()
                     form.submit()
                 })
             }
@@ -29,9 +29,18 @@ class LoadSpinner {
 
 
     /**
-     * Aktiviert den LoadSpinner.
+     * @deprecated use this.activate() instead.
+     * @todo Remove in Version 2.0
      */
     activte() {
+        this.activate()
+    }
+
+
+    /**
+     * Aktiviert den LoadSpinner.
+     */
+    activate() {
         let loadingDiv = document.getElementById('loading')
 
         if (null === loadingDiv) {
