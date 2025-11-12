@@ -3,7 +3,7 @@
 /**
  * @since       06.11.2024 - 09:00
  * @author      Patrick Froch <info@netgroup.de>
- * @see         http://metgroup.de
+ * @see         http://netgroup.de
  * @copyright   NetGroup GmbH 2024
  * @license     EULA
  */
@@ -48,6 +48,33 @@ class LoadSpinner {
 
         if (null !== loadingDiv) {
             loadingDiv.classList.add('hidden')
+        }
+    }
+
+
+    /**
+     * Erstellt den Container. Kann genutzt werden, um den Container zu erstellen, wenn nicht das Modul verwendet wird.
+     *
+     * Der Container muss so aussehen:
+     * <div class="container">
+     *     <div id="loading" class="loading hidden">
+     *         Loading ...
+     *     </div>
+     * </div>
+     */
+    insertContainer() {
+        const body = document.getElementsByTagName('body')
+
+        if (null !== body && undefined !== body) {
+            const loadingDiv = document.createElement("div")
+            loadingDiv.classList.add('loading hidden')
+            loadingDiv.id = "loading"
+
+            const container = document.createElement("div")
+            container.classList.add('container')
+            container.appendChild(loadingDiv)
+
+            body.appendChild(container)
         }
     }
 }
