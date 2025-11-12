@@ -32,7 +32,13 @@ class LoadSpinner {
      * Aktiviert den LoadSpinner.
      */
     activte() {
-        const loadingDiv = document.getElementById('loading')
+        let loadingDiv = document.getElementById('loading')
+
+        if (null === loadingDiv) {
+            this.insertContainer()
+        }
+
+        loadingDiv = document.getElementById('loading')
 
         if (null !== loadingDiv) {
             loadingDiv.classList.remove('hidden')
@@ -65,16 +71,17 @@ class LoadSpinner {
     insertContainer() {
         const body = document.getElementsByTagName('body')
 
-        if (null !== body && undefined !== body) {
+        if (null !== body[0] && undefined !== body[0]) {
             const loadingDiv = document.createElement("div")
-            loadingDiv.classList.add('loading hidden')
+            loadingDiv.classList.add('hidden')
+            loadingDiv.classList.add('loading')
             loadingDiv.id = "loading"
 
             const container = document.createElement("div")
             container.classList.add('container')
             container.appendChild(loadingDiv)
 
-            body.appendChild(container)
+            body[0].appendChild(container)
         }
     }
 }
