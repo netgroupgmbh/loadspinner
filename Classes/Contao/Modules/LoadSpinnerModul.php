@@ -2,10 +2,12 @@
 
 /**
  * @since       25.11.2024 - 15:28
+ *
  * @author      Patrick Froch <info@netgroup.de>
+ *
  * @see         http://www.netgroup.de
+ *
  * @copyright   NetGroup GmbH 2024
- * @license     EULA
  */
 
 declare(strict_types=1);
@@ -15,7 +17,7 @@ namespace NetGroup\LoadSpinner\Classes\Contao\Modules;
 use Contao\BackendTemplate;
 use Contao\Module;
 use Contao\System;
-use Esit\Scopehelper\Classes\Services\Helper\ScopeHelper;
+use NetGroup\LoadSpinner\Classes\Services\Helper\ScopeHelper;
 
 class LoadSpinnerModul extends Module
 {

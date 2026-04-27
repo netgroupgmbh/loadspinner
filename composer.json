@@ -16,8 +16,7 @@
     },
     "require": {
         "php": "^8.2",
-        "contao/core-bundle": "^5.3",
-        "esit/scopehelper": "^1.0"
+        "contao/core-bundle": "^5.3"
     },
     "require-dev": {
         "contao/test-case": "^5.3",

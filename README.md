@@ -18,7 +18,6 @@ __NetGroup GmbH:__ Patrick Froch <info@netgroup.de>
 
 - php: ^8.2
 - contao/core-bundle:^5.3
-- esit/scopehelper: ^1.0
 
 
 ## Usage

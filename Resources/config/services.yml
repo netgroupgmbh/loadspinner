@@ -4,6 +4,9 @@ services:
         autowire: true
         autoconfigure: true
 
+    NetGroup\LoadSpinner\Classes\Services\Helper\ScopeHelper:
+        public: true
+
 #    NetGroup\LoadSpinner\Classes\Services\ExampleHelper:
 #        arguments:
 #            - '%kernel.project_dir%'
